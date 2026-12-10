@@ -6645,5 +6645,27 @@
     "urlFull": null,
     "llms-full-txt-tokens": 0,
     "mainDomain": "https://simplepdf.com"
+  },
+  {
+    "url": "https://rixl.com/llms.txt",
+    "urlFull": "https://rixl.com/llms-full.txt",
+    "title": "Rixl",
+    "category": "Developer tools",
+    "description": "Unified media & cloud infrastructure for video, image, and feed APIs.",
+    "mainDomain": "https://rixl.com",
+    "down": false,
+    "llms-txt-tokens": 2079,
+    "llms-full-txt-tokens": 56361
+  },
+  {
+    "url": "https://developers.rixl.com/llms.txt",
+    "urlFull": "https://developers.rixl.com/llms-full.txt",
+    "title": "Rixl Developer Docs",
+    "category": "Developer tools",
+    "description": "Rixl developer documentation, REST API reference, OpenAPI spec, MCP, and multi-language SDKs.",
+    "mainDomain": "https://developers.rixl.com",
+    "down": false,
+    "llms-txt-tokens": 15863,
+    "llms-full-txt-tokens": 121636
   }
 ]

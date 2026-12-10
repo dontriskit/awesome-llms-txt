@@ -1,0 +1,108 @@
+# Rixl
+
+> The media platform for teams building video, image, and feed experiences.
+
+Each link below is the Markdown version of a page on rixl.com.
+
+## Pages
+
+- [Rixl - Media infrastructure for video, image, and feed](https://rixl.com/index.md): The media platform for teams building video, image, and feed experiences.
+- [Careers | Rixl](https://rixl.com/careers.md): Join Rixl and help build the media layer for modern software.
+- [Case studies | Rixl](https://rixl.com/case-studies.md): Detailed customer scenarios showing how Rixl runs creator, learning, commerce, and community products.
+- [Changelog | Rixl](https://rixl.com/changelog.md): Product launches, API updates, and improvements to video, image, feed, analytics, and operations.
+- [Company | Rixl](https://rixl.com/company.md): Meet the team and mission behind Rixl: one platform for processing, delivering, measuring, and operating media.
+- [Rixl vs alternatives | Rixl](https://rixl.com/compare.md): See how Rixl combines video, image, feed, analytics, storage, delivery, and developer tooling in one media platform.
+- [Compliance | Rixl](https://rixl.com/compliance.md): Rixl Trust Hub: security and privacy documentation, framework status, and legal terms for teams evaluating Rixl.
+- [Customers | Rixl](https://rixl.com/customers.md): See how teams use Rixl to build reliable video, image, and feed products.
+- [Developers | Rixl](https://rixl.com/developers.md): Start building with Rixl APIs, SDKs, and developer tools in minutes.
+- [Docs | Rixl](https://rixl.com/docs.md): Find the right starting point for Rixl: SDK quickstarts, REST and gRPC APIs, CLI workflows, and practical guides.
+- [Data processing addendum | Rixl](https://rixl.com/dpa.md): The data processing terms that apply when Rixl processes personal data on behalf of a customer.
+- [Network | Rixl](https://rixl.com/network.md): How Rixl uploads, converts, stores, and streams media: multi-region projects, custom domains, and adaptive HLS and DASH playback.
+- [Partners | Rixl](https://rixl.com/partners.md): Partner programs for technology platforms, agencies, and service providers building media products on the Rixl API.
+- [Press | Rixl](https://rixl.com/press.md): Press releases, brand assets, and media contact information for Rixl.
+- [Privacy policy | Rixl](https://rixl.com/privacy.md): How Rixl collects, uses, shares, and retains personal data, and how to exercise your data protection rights.
+- [Products | Rixl](https://rixl.com/products.md): Rixl products include media processing, delivery, storage, analytics, feed APIs, and developer tools.
+- [Resources | Rixl](https://rixl.com/resources.md): Quickstarts, SDKs, API references, CLI guides, and practical resources for building on Rixl.
+- [Security | Rixl](https://rixl.com/security.md): Passkeys, MFA, RBAC policies, rotatable API keys, and instant token revocation for teams building media products.
+- [Solutions | Rixl](https://rixl.com/solutions.md): Industry solutions for live events, on-demand libraries, UGC feeds, education, sports, and social commerce.
+- [Support | Rixl](https://rixl.com/support.md): Get help with Rixl: product documentation, sales and solution engineering, security reporting, and billing questions.
+- [Terms of service | Rixl](https://rixl.com/terms.md): The terms that govern access to and use of the Rixl platform, APIs, SDKs, and website.
+- [Trust Hub | Rixl](https://rixl.com/trust-hub.md): Rixl’s Trust Hub: security, privacy, compliance, and responsible AI practices for teams evaluating the platform.
+- [Why Rixl | Rixl](https://rixl.com/why-rixl.md): One media platform for upload, processing, delivery, feeds, analytics, and workspace operations instead of five vendors.
+- [Richer product media without slower catalog pages | Rixl](https://rixl.com/case-studies/commerce-marketplace.md): A marketplace serves seller photos and short product video through one media API, on its own domain, with regions set per project.
+- [A mixed-media feed the product team controls | Rixl](https://rixl.com/case-studies/community-feed.md): A community app ships a vertical feed of images and clips, with likes, comments, and shares configured per feed.
+- [A course library that loads ready to learn | Rixl](https://rixl.com/case-studies/course-library.md): An education team publishes lessons with chaptered video, instant image placeholders, and completion analytics for every module.
+- [One video pipeline for a creator platform | Rixl](https://rixl.com/case-studies/creator-platform.md): A subscription creator platform replaced a hand-built encoding chain with signed uploads, automatic quality levels, and adaptive playback behind one API.
+- [On-demand classes with a feed that keeps members moving | Rixl](https://rixl.com/case-studies/fitness-classes.md): A fitness app pairs a class video library with a short-form feed, then measures retention across both surfaces.
+- [Match highlights published while interest is highest | Rixl](https://rixl.com/case-studies/sports-highlights.md): A sports media team turns post-match uploads into adaptive highlight VOD, then reads heatmaps to see which moments get rewatched.
+- [Analytics | Rixl](https://rixl.com/products/analytics.md): Per-impression, session, and feed analytics.
+- [Audio Tracks | Rixl](https://rixl.com/products/audio.md): Multi-language audio tracks and subtitle timing.
+- [Chapters | Rixl](https://rixl.com/products/chapters.md): Auto-index long-form video with chapter markers.
+- [Edge Delivery | Rixl](https://rixl.com/products/delivery.md): Global edge delivery with format negotiation.
+- [Events | Rixl](https://rixl.com/products/events.md): Playback, interaction, and conversion events.
+- [Feed | Rixl](https://rixl.com/products/feed.md): Mixed-media posts into vertical and grid feeds.
+- [Image | Rixl](https://rixl.com/products/image.md): Resize, reformat, and deliver modern formats.
+- [Realtime | Rixl](https://rixl.com/products/realtime.md): Live dashboards for sessions, events, and feeds.
+- [Object Storage | Rixl](https://rixl.com/products/storage.md): Presigned uploads, S3 ready storage, and lifecycle hooks.
+- [Subtitles | Rixl](https://rixl.com/products/subtitles.md): Upload and sync subtitle files to any video.
+- [Video | Rixl](https://rixl.com/products/video.md): Adaptive video with renditions, captions, and multi-audio.
+- [Storage Webhooks | Rixl](https://rixl.com/products/webhooks.md): React to uploads and lifecycle events in real time.
+- [Education and training solutions | Rixl](https://rixl.com/solutions/education.md): Deliver course video with chapters, multi-language subtitles and audio, workspace roles, and retention and completion analytics.
+- [Live streaming solutions | Rixl](https://rixl.com/solutions/live-streaming.md): Turn live broadcasts into adaptive HLS and DASH replays within minutes, with chapters, multi-language audio, and playback analytics.
+- [Social commerce solutions | Rixl](https://rixl.com/solutions/social-commerce.md): Combine product video and imagery in shoppable feeds with instant blurred placeholders, funnels, and retention reporting.
+- [Sports and events solutions | Rixl](https://rixl.com/solutions/sports-and-events.md): Publish match replays and highlights with HDR renditions, commentary audio tracks, chapter markers, and hot-segment analytics.
+- [UGC platform solutions | Rixl](https://rixl.com/solutions/ugc-platforms.md): Ship creator uploads, mixed-media feeds, likes, comments, shares, and per-creator profiles with the Rixl Feed component and API.
+- [Use cases | Rixl](https://rixl.com/solutions/use-cases.md): Creator platforms, education, commerce, communities, healthcare, and legal products built with Rixl.
+- [Video on demand solutions | Rixl](https://rixl.com/solutions/video-on-demand.md): Run an on-demand library on presigned uploads, HDR renditions, subtitles, chapters, custom domains, and completion analytics.
+
+## Developers
+
+- [Developer documentation index](https://developers.rixl.com/llms.txt): guides, SDKs and API reference as Markdown
+- [Developer documentation full text](https://developers.rixl.com/llms-full.txt): every documentation page in one file
+- [OpenAPI specification](https://raw.githubusercontent.com/rixlhq/openapi/main/openapi.yaml): the Rixl HTTP API contract
+
+## Optional
+
+- [Full text](https://rixl.com/en/llms-full.txt): every page above in one file
+- [llms.txt (de)](https://rixl.com/de/llms.txt)
+- [llms.txt (es)](https://rixl.com/es/llms.txt)
+- [llms.txt (fr)](https://rixl.com/fr/llms.txt)
+- [llms.txt (it)](https://rixl.com/it/llms.txt)
+- [llms.txt (pl)](https://rixl.com/pl/llms.txt)
+- [llms.txt (ru)](https://rixl.com/ru/llms.txt)
+- [llms.txt (tr)](https://rixl.com/tr/llms.txt)
+- [llms.txt (uk)](https://rixl.com/uk/llms.txt)
+- [llms.txt (ar)](https://rixl.com/ar/llms.txt)
+- [llms.txt (pt)](https://rixl.com/pt/llms.txt)
+- [llms.txt (ja)](https://rixl.com/ja/llms.txt)
+- [llms.txt (zh)](https://rixl.com/zh/llms.txt)
+- [llms.txt (ko)](https://rixl.com/ko/llms.txt)
+- [llms.txt (hi)](https://rixl.com/hi/llms.txt)
+- [llms.txt (id)](https://rixl.com/id/llms.txt)
+- [llms.txt (vi)](https://rixl.com/vi/llms.txt)
+- [llms.txt (da)](https://rixl.com/da/llms.txt)
+- [llms.txt (sv)](https://rixl.com/sv/llms.txt)
+- [llms.txt (nl)](https://rixl.com/nl/llms.txt)
+- [llms.txt (fi)](https://rixl.com/fi/llms.txt)
+- [llms.txt (nb)](https://rixl.com/nb/llms.txt)
+- [llms.txt (zh-TW)](https://rixl.com/zh-TW/llms.txt)
+- [llms.txt (th)](https://rixl.com/th/llms.txt)
+- [llms.txt (fil)](https://rixl.com/fil/llms.txt)
+- [llms.txt (bn)](https://rixl.com/bn/llms.txt)
+- [llms.txt (ta)](https://rixl.com/ta/llms.txt)
+- [llms.txt (te)](https://rixl.com/te/llms.txt)
+- [llms.txt (mr)](https://rixl.com/mr/llms.txt)
+- [llms.txt (ur)](https://rixl.com/ur/llms.txt)
+- [llms.txt (fa)](https://rixl.com/fa/llms.txt)
+- [llms.txt (sw)](https://rixl.com/sw/llms.txt)
+- [llms.txt (ha)](https://rixl.com/ha/llms.txt)
+- [llms.txt (ro)](https://rixl.com/ro/llms.txt)
+- [llms.txt (el)](https://rixl.com/el/llms.txt)
+- [llms.txt (hu)](https://rixl.com/hu/llms.txt)
+- [llms.txt (cs)](https://rixl.com/cs/llms.txt)
+- [llms.txt (he)](https://rixl.com/he/llms.txt)
+- [llms.txt (pa)](https://rixl.com/pa/llms.txt)
+- [llms.txt (gu)](https://rixl.com/gu/llms.txt)
+- [llms.txt (kn)](https://rixl.com/kn/llms.txt)
+- [llms.txt (ml)](https://rixl.com/ml/llms.txt)
+- [llms.txt (ms)](https://rixl.com/ms/llms.txt)
