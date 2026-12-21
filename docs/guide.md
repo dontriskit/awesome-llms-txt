@@ -12,24 +12,21 @@ https://your-domain.com/llms.txt
 
 ## 2. File Format
 
-Use plain text with simple key-value pairs and sections. Include:
+The [llms.txt proposal](https://llmstxt.org/) uses Markdown. Start with a single H1 containing the project name. This is the only required section.
 
-- **Title:** Your project or site name
-- **Description:** A concise summary of what your site offers
-- **Category:** (Optional) Comma-separated tags to describe content
-- **Links:** A list of URLs to docs, APIs, tutorials, or blogs
+You can add a short summary as a blockquote, then a paragraph explaining how to use the project. Group related links under H2 headings. For each link, use a Markdown list item with a descriptive label and an absolute URL. Add a short note after the link when it helps readers choose between resources.
 
 ## 3. Minimal Example
 
-```text
-Title: MyProject
-Description: A platform for AI-powered analytics
-Category: Analytics, AI
+```markdown
+# MyProject
 
-Links:
-  - https://your-domain.com/docs/api/overview
-  - https://your-domain.com/tutorials/llm-usage
-  - https://your-domain.com/blog/releases
+> Analytics tools for developers.
+
+## Documentation
+
+- [API reference](https://example.com/docs/api/)
+- [First query](https://example.com/tutorials/first-query/)
 ```
 
 ## 4. Optional Full Documentation
@@ -53,6 +50,8 @@ python3 scraper.py
 ```
 
 Successful fetches are saved under `websites/<your_domain>/` and indexed in `_metadata.json`.
+
+Check one path through the documentation as well. For example, open [B2B Influencers’ llms.txt](https://b2binfluencer.marketing/llms.txt), follow **Search API**, and fetch the first result’s `markdown_url`. Check that the response is Markdown and that its heading identifies the same creator as the JSON record. This catches stale examples even when the index itself returns HTTP 200.
 
 ## 6. Best Practices
 
