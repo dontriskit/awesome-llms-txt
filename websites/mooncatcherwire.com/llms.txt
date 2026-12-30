@@ -1,0 +1,51 @@
+# Moon Catcher Wire
+
+> Crypto news, ranked by AI. Every story from dozens of publishers, scored for sentiment and market impact, with the price move since it broke. Free, updated all day.
+
+The board, its feeds and the MCP server are free and need no account.
+
+The board is one page, https://www.mooncatcherwire.com/. Request it with `Accept: text/markdown` for the Markdown form, or read /index.md directly: built with every bake from the same board, with the same editorial decisions, as the page and the feeds.
+
+Support: admin@mooncatcherwire.com, for questions, problems or a report of something wrong on the wire, the MCP server included. Our staff answer it; how that mail is handled is under "When you contact us" in the Privacy policy.
+
+## The board
+
+- [The board as Markdown](https://www.mooncatcherwire.com/index.md): the market digest, the top of the board and the latest wire
+- [RSS 2.0](https://www.mooncatcherwire.com/feed.xml): the latest 50 stories
+- [JSON Feed 1.1](https://www.mooncatcherwire.com/feed.json): the same 50 stories
+- [Archive](https://www.mooncatcherwire.com/archive/): one page per day
+
+## Signals (beta)
+
+- [Signals](https://www.mooncatcherwire.com/signals/): Bitcoin only, in beta. Trend and confidence across thirteen timeframes, each one led by its direction recomputed every minute, the bull, base and bear cases with their probabilities, support and resistance, candles, the derivatives market (funding, open interest, liquidations, long/short, taker volume, ETF flows, max pain, two fear and greed indexes from two publishers, never averaged), the upstream's sentiment readings (an hourly rollup, one upstream-wide series, not scoped to one org; its 24-hour EMA, a news index and a blend), the range over its latest hourly bars and each BTC price feed's freshness, each value with the time it was observed. Analysis of public market data, not investment advice: no price target or trade plan is published
+- [Signals as JSON](https://www.mooncatcherwire.com/signals.json): the snapshot that page renders, rebuilt every five minutes. A source that failed is named in `degraded_reasons` and keeps its last good value with its original time; one never fetched is `null`, never `0`. Answers 204 until the first snapshot is stored. Beside it, `live`: each timeframe's direction recomputed every minute from candles (the price against the mean of that timeframe's last 20 closes, the rule TSP's analysis uses for its direction), with its price's own time and, for a reading that was refused, why. When the owner has published it, `model_reading`: a language model's reading of each horizon's trend (scalp, short, long) as probabilities of bullish, bearish and neutral, made only from this snapshot and `live`, with when it was read and checked, which inputs were stale or missing, and why a horizon has none; absent while unpublished and `null` when published but unavailable. Not a forecast, a price or advice
+- [Signals over MCP](https://www.mooncatcherwire.com/agents/): six snapshot tools (`mcw-signals-overview`, `mcw-signals-thesis`, `mcw-signals-market-data`, `mcw-signals-sentiment`, `mcw-signals-charts`, `mcw-signals-meta`) and, when the change log is published, `mcw-signals-history` for its newest rows. All are free, with the same MCP limits. The Signals page offers the six snapshot tools over WebMCP, not the history tool.
+- [Signal change log in bulk](https://www.mooncatcherwire.com/api/v1/signals/changes): when published, a 30-day index and one JSON file per UTC day at `/api/v1/signals/changes/YYYY-MM-DD`, oldest row first. No account needed.
+
+## Blog and newsletter
+
+- [Daily market blog](https://www.mooncatcherwire.com/blog/): one post a day on the day in crypto news, written by AI from the wire's daily digest; news analysis, not financial advice. Its RSS 2.0 feed is https://www.mooncatcherwire.com/blog/feed.xml (the newest 30 posts)
+- [Newsletter](https://www.mooncatcherwire.com/blog/#newsletter): each new blog post by email, once, to confirmed subscribers. Double opt-in and one-click unsubscribe. A person signs up their own address in a browser; it is not an API for agents
+
+## For agents
+
+- [MCP server](https://mooncatcherwire.com/mcp): thirteen read-only tools over Streamable HTTP, six for the news board and seven for Bitcoin signals (beta) when the change log is published; twelve tools otherwise. Free, no account needed: call it with no Authorization header. 30 requests a minute and 1,000 a day per IP. OAuth is optional.
+- [For agents](https://www.mooncatcherwire.com/agents/): the MCP server in one page â€” setup for common clients, the tools, the limits
+- [A2A agent](https://mooncatcherwire.com/.well-known/agent-card.json): the same news for other agents â€” SendMessage "top", "digest" or any search term to https://mooncatcherwire.com/a2a; each answer is the matching MCP tool's JSON, plus each story's page (and the board's mood, with the top stories and the digest), from the same stored board. Free, same limits as the MCP server
+- [auth.md](https://mooncatcherwire.com/auth.md): no credential needed for the MCP server or the A2A agent; optionally, an agent can register itself with no account (auth.md v0.6: `POST /agent/identity`, then the jwt-bearer grant, counted per registration rather than per IP) and a person with an account can claim the registration; optional OAuth 2.1 (dynamic client registration, PKCE, scope `news:read`) for account holders, portal API keys for REST
+- [Agent skills](https://mooncatcherwire.com/.well-known/agent-skills/index.json): two SKILL.md files, for the MCP tools and for reading the board and its feeds
+- [AI Catalog](https://mooncatcherwire.com/.well-known/ard.json): the MCP server, the A2A agent, the skills and the REST API in one Agentic Resource Discovery document, each with sample queries (also at /.well-known/ai-catalog.json)
+- [Topics](https://mooncatcherwire.com/api/v1/topics): the public list of topic rules. `GET /api/v1/stories` takes the same filters and needs a portal API key as `Authorization: Bearer`.
+
+## About this site
+
+- [About](https://www.mooncatcherwire.com/about/): what the wire is, how stories are scored and ranked, and how to reach us
+- [How scores are shown](https://www.mooncatcherwire.com/agents/#how-scores-are-shown): impact in /board.json and in /api/v1/stories and MCP is a 0â€“1 float. The score shown to readers is NN/100 (multiply the float by 100). AI-scored, not a forecast. Each story also carries `impact_100`, that score as an integer 0â€“100: `Math.round(impact * 100)`, so 0.005 is 1, and null when impact is missing or outside 0â€“1
+- [FAQ](https://www.mooncatcherwire.com/faq/): short answers: what the wire is, how stories are scored (AI-scored, not a forecast), following on X and LinkedIn, the free MCP server, and how to reach us
+- [Terms of use](https://www.mooncatcherwire.com/terms/): news analysis, not financial advice; the rules for the pages, feeds, API and MCP server
+- [Contact](https://www.mooncatcherwire.com/contact/): the publisher (TEA Core / Moon Catcher Wire) and its email, admin@mooncatcherwire.com, for corrections, editorial questions, advertising, privacy requests and press
+- [Privacy policy](https://www.mooncatcherwire.com/privacy/): no reader accounts needed, no tracking cookies of our own; Google AdSense ads, which may set Google's advertising cookies, only on the board and the daily blog posts, in fixed places (Google's Auto ads are not used), with Google's ad code added only on www.mooncatcherwire.com and mooncatcherwire.com; stories, the archive, the blog's index, Signals, the agents page, the info pages, the feeds, the MCP server and the emails carry none; with Google's consent message in the EEA, the UK and Switzerland and an opt-out from personalised ads; visits counted by Cloudflare Web Analytics, which sets no cookies; Cloudflare's bot check sets a security cookie
+
+## Optional
+
+- [Portal](https://mooncatcherwire.com/portal): see the connector's usage, make an API key, download the skills (sign-in required)
