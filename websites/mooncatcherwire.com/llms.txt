@@ -30,8 +30,8 @@ Support: admin@mooncatcherwire.com, for questions, problems or a report of somet
 ## For agents
 
 - [MCP server](https://mooncatcherwire.com/mcp): thirteen read-only tools over Streamable HTTP, six for the news board and seven for Bitcoin signals (beta) when the change log is published; twelve tools otherwise. Free, no account needed: call it with no Authorization header. 30 requests a minute and 1,000 a day per IP. OAuth is optional.
-- [For agents](https://www.mooncatcherwire.com/agents/): the MCP server in one page â€” setup for common clients, the tools, the limits
-- [A2A agent](https://mooncatcherwire.com/.well-known/agent-card.json): the same news for other agents â€” SendMessage "top", "digest" or any search term to https://mooncatcherwire.com/a2a; each answer is the matching MCP tool's JSON, plus each story's page (and the board's mood, with the top stories and the digest), from the same stored board. Free, same limits as the MCP server
+- [For agents](https://www.mooncatcherwire.com/agents/): the MCP server in one page — setup for common clients, the tools, the limits
+- [A2A agent](https://mooncatcherwire.com/.well-known/agent-card.json): the same news for other agents — SendMessage "top", "digest" or any search term to https://mooncatcherwire.com/a2a; each answer is the matching MCP tool's JSON, plus each story's page (and the board's mood, with the top stories and the digest), from the same stored board. Free, same limits as the MCP server
 - [auth.md](https://mooncatcherwire.com/auth.md): no credential needed for the MCP server or the A2A agent; optionally, an agent can register itself with no account (auth.md v0.6: `POST /agent/identity`, then the jwt-bearer grant, counted per registration rather than per IP) and a person with an account can claim the registration; optional OAuth 2.1 (dynamic client registration, PKCE, scope `news:read`) for account holders, portal API keys for REST
 - [Agent skills](https://mooncatcherwire.com/.well-known/agent-skills/index.json): two SKILL.md files, for the MCP tools and for reading the board and its feeds
 - [AI Catalog](https://mooncatcherwire.com/.well-known/ard.json): the MCP server, the A2A agent, the skills and the REST API in one Agentic Resource Discovery document, each with sample queries (also at /.well-known/ai-catalog.json)
@@ -40,7 +40,7 @@ Support: admin@mooncatcherwire.com, for questions, problems or a report of somet
 ## About this site
 
 - [About](https://www.mooncatcherwire.com/about/): what the wire is, how stories are scored and ranked, and how to reach us
-- [How scores are shown](https://www.mooncatcherwire.com/agents/#how-scores-are-shown): impact in /board.json and in /api/v1/stories and MCP is a 0â€“1 float. The score shown to readers is NN/100 (multiply the float by 100). AI-scored, not a forecast. Each story also carries `impact_100`, that score as an integer 0â€“100: `Math.round(impact * 100)`, so 0.005 is 1, and null when impact is missing or outside 0â€“1
+- [How scores are shown](https://www.mooncatcherwire.com/agents/#how-scores-are-shown): impact in /board.json and in /api/v1/stories and MCP is a 0–1 float. The score shown to readers is NN/100 (multiply the float by 100). AI-scored, not a forecast. Each story also carries `impact_100`, that score as an integer 0–100: `Math.round(impact * 100)`, so 0.005 is 1, and null when impact is missing or outside 0–1
 - [FAQ](https://www.mooncatcherwire.com/faq/): short answers: what the wire is, how stories are scored (AI-scored, not a forecast), following on X and LinkedIn, the free MCP server, and how to reach us
 - [Terms of use](https://www.mooncatcherwire.com/terms/): news analysis, not financial advice; the rules for the pages, feeds, API and MCP server
 - [Contact](https://www.mooncatcherwire.com/contact/): the publisher (TEA Core / Moon Catcher Wire) and its email, admin@mooncatcherwire.com, for corrections, editorial questions, advertising, privacy requests and press
